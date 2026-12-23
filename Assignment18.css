@@ -1,0 +1,111 @@
+  body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #ffffff;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        header {
+            background-color: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        main {
+            padding: 15px 60px;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        caption {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        th, td {
+            border: 1px solid #999;
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e8eaf6;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        fieldset {
+            border: 1px solid #888;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        legend {
+            padding: 0 5px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        input[type="text"],
+        input[type="email"] {
+            width: 260px;
+            padding: 4px;
+            border: 1px solid #767676;
+        }
+
+        select {
+            padding: 3px 6px;
+            border: 1px solid #767676;
+            background-color: #f8f8f8;
+        }
+
+        textarea {
+            width: 300px;
+            height: 75px;
+            padding: 4px;
+            border: 1px solid #767676;
+        }
+
+        button {
+            padding: 4px 10px;
+            font-size: 15px;
+            cursor: pointer;
+            background-color: #efefef;
+            border: 1px solid #767676;
+            border-radius: 2px;
+        }
+
+        footer {
+            background-color: #1a237e;
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+            font-size: 14px;
+        }
